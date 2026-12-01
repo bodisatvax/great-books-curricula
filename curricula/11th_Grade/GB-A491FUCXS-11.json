@@ -1,0 +1,25 @@
+{
+  "curriculum_id": "GB-A491FUCXS-11",
+  "generated_at": "2026-12-01T23:23:38.055386Z",
+  "topic": "Warpeace",
+  "subtopic": "6b. Liberty, justice, honor, peace as ends of war",
+  "grade": "11th Grade",
+  "language": "English",
+  "weeks": 6,
+  "authors": [
+    "Gibbon",
+    "Kant"
+  ],
+  "titles": [
+    "Decline and Fall",
+    "Science of Right"
+  ],
+  "total_sources": 2,
+  "question_type": "fill-in-the-blank",
+  "question_count": 5,
+  "christian_mode": false,
+  "christian_lens": null,
+  "interest_profile": null,
+  "mode": "topic_to_books",
+  "metadata_version": "1.0"
+}
